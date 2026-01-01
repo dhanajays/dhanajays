@@ -1,5 +1,54 @@
-# 💫 About Me:
-👋 About Me<br><br>I am a student at COEP Technological University, Pune, passionate about learning and building practical technology solutions.<br><br>🔭 I’m currently working on<br><br>Data Science and Machine Learning projects<br><br>Web applications using Python and modern frameworks<br><br>Academic and real-world projects to strengthen problem-solving skills<br><br>👯 I’m looking to collaborate on<br><br>Beginner to intermediate level Data Science / ML projects<br><br>Open-source Python projects<br><br>Web development and automation ideas<br><br>🤝 I’m looking for help with<br><br>Improving machine learning model performance<br><br>Best practices in backend and full-stack development<br><br>Structuring projects at an industry level<br><br>🌱 I’m currently learning<br><br>Machine Learning and Data Science<br><br>Python, SQL, and data analysis tools<br><br>Backend development concepts<br><br>💬 Ask me about<br><br>Python programming<br><br>Machine Learning fundamentals<br><br>Data analysis and academic projects<br><br>⚡ Fun fact<br><br>I enjoy learning new technologies step by step and turning ideas into working projects 🚀
+# 👋 Hi, I'm Dhanu
+
+🎓 Student at **COEP Technological University, Pune**  
+💡 Interested in Data Science, Machine Learning & Backend Development  
+
+---
+
+## 🔭 Currently Working On
+- Data Science & Machine Learning projects  
+- Web applications using Python and modern frameworks  
+- Academic and real-world projects to improve problem-solving skills  
+
+---
+
+## 👯 Looking to Collaborate On
+- Beginner to intermediate Data Science / ML projects  
+- Open-source Python projects  
+- Web development and automation ideas  
+
+---
+
+## 🤝 Looking for Help With
+- Improving machine learning model performance  
+- Best practices in backend & full-stack development  
+- Industry-level project structuring  
+
+---
+
+## 🌱 Currently Learning
+- Machine Learning & Data Science  
+- Python, SQL, and data analysis tools  
+- Backend development concepts  
+
+---
+
+## 💬 Ask Me About
+- Python programming  
+- Machine Learning fundamentals  
+- Data analysis and academic projects  
+
+---
+
+## ⚡ Fun Fact
+- I enjoy learning new technologies step by step and turning ideas into working projects 🚀  
+
+---
+
+## 📫 Connect With Me
+- GitHub: [github.com/your-username](https://github.com/your-username)
+- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+
 
 
 ## 🌐 Socials:
