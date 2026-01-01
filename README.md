@@ -45,9 +45,7 @@
 
 ---
 
-## 📫 Connect With Me
-- GitHub: [github.com/your-username](https://github.com/your-username)
-- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+
 
 
 
