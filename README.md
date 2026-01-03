@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dhanu
+# 👋 Hi, I'm Dhananjay
 
 🎓 Student at **COEP Technological University, Pune**  
 💡 Interested in Data Science, Machine Learning & Backend Development  
